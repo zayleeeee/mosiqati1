@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Page setup: charset, responsive viewport, page title, css file, and javascript file -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | MOSIQATI</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+<!-- Header: contains the logo, navigation links, language button, font size controls, and cart link -->
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/officialLogo.png" alt="MOSIQATI logo"><span>MOSIQATI</span></a>
+  <nav class="main-nav"><a class="" href="index.html" data-en="Home" data-ar="الرئيسية">Home</a><a class="" href="store.html" data-en="Store" data-ar="المتجر">Store</a><a class="" href="gifts.html" data-en="Gifts" data-ar="الهدايا">Gifts</a><a class="" href="offers.html" data-en="Offers" data-ar="العروض">Offers</a><a class="" href="about.html" data-en="About" data-ar="من نحن">About</a><a class="active" href="contact.html" data-en="Contact" data-ar="تواصل معنا">Contact</a><a class="" href="cart.html" data-en="Cart" data-ar="السلة">Cart</a></nav>
+  <div class="tools">
+    <button id="langBtn" class="tool-btn">عربي</button>
+    <button id="fontDown" class="tool-btn" aria-label="Decrease font size">A-</button>
+    <button id="fontUp" class="tool-btn" aria-label="Increase font size">A+</button>
+  </div>
+</header>
+<!-- Main content: this section changes depending on the page purpose -->
+<main><section class="page-title"><h1 data-en="Contact us" data-ar="تواصل معنا">Contact us</h1><p data-en="Send a message or find us through our contact channels." data-ar="ارسل رساله او تواصل معنا من خلال قنوات التواصل.">Send a message or find us through our contact channels.</p></section><section class="contact-wrap"><!-- Contact form: allows users to send their name, email, and message -->
+<form id="contactForm" class="contact-form"><label>Name<input type="text" id="name" required></label><label>Email<input type="email" id="email" required></label><label>Message<textarea id="message" rows="5" required></textarea></label><button class="btn primary" type="submit">Send message</button><p id="formMsg" class="form-msg"></p></form><div class="map-card"><h2>Our location</h2><!-- Map iframe: embeds the store location inside the contact page -->
+<iframe title="MOSIQATI map" src="https://www.google.com/maps?q=Amman%20Jordan&output=embed" loading="lazy"></iframe></div></section></main>
+<!-- Footer: shows store social media links and extra website information -->
+<footer class="footer">
+  <div>
+    <img src="assets/officialLogo.png" alt="MOSIQATI small logo" class="footer-logo">
+    <p data-en="A modern music store for instruments, studio tools, gifts and exclusive offers." data-ar="متجر موسيقي حديث للالات الموسيقية و معدات الاستوديو و الهدايا و العروض الحصرية.">A modern music store for instruments, studio tools, gifts and exclusive offers.</p>
+  </div>
+  <div class="footer-links">
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>
+  </div>
+</footer>
+
+</body>
+</html>

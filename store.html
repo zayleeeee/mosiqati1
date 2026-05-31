@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Page setup: charset, responsive viewport, page title, css file, and javascript file -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Store | MOSIQATI</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+<!-- Header: contains the logo, navigation links, language button, font size controls, and cart link -->
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/officialLogo.png" alt="MOSIQATI logo"><span>MOSIQATI</span></a>
+  <nav class="main-nav"><a class="" href="index.html" data-en="Home" data-ar="الرئيسية">Home</a><a class="active" href="store.html" data-en="Store" data-ar="المتجر">Store</a><a class="" href="gifts.html" data-en="Gifts" data-ar="الهدايا">Gifts</a><a class="" href="offers.html" data-en="Offers" data-ar="العروض">Offers</a><a class="" href="about.html" data-en="About" data-ar="من نحن">About</a><a class="" href="contact.html" data-en="Contact" data-ar="تواصل معنا">Contact</a><a class="" href="cart.html" data-en="Cart" data-ar="السلة">Cart</a></nav>
+  <div class="tools">
+    <button id="langBtn" class="tool-btn">عربي</button>
+    <button id="fontDown" class="tool-btn" aria-label="Decrease font size">A-</button>
+    <button id="fontUp" class="tool-btn" aria-label="Increase font size">A+</button>
+  </div>
+</header>
+<!-- Main content: this section changes depending on the page purpose -->
+<main>
+<section class="page-title"><h1 data-en="Store" data-ar="المتجر">Store</h1><p data-en="Browse instruments and studio products. Use search or categories to find items quickly." data-ar="تصفح الالات و منتجات الاستوديو. استخدم البحث او التصنيفات للوصول للمنتجات بسرعه.">Browse instruments and studio products. Use search or categories to find items quickly.</p></section>
+<section class="store-controls"><input id="searchInput" type="search" placeholder="Search products..."><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="guitar">Guitars</button><button class="filter" data-filter="oud">Ouds</button><button class="filter" data-filter="piano">Pianos</button><button class="filter" data-filter="studio">Studio</button></section>
+<!-- Product grid: product cards include details and add to cart buttons -->
+<section class="product-grid">
+<article class="product-card" data-category="guitar" data-name="acoustic guitar">
+ <img src="assets/in guitar/acousticguitar.png" alt="Acoustic Guitar">
+ <div class="product-info"><h3>Acoustic Guitar</h3><p class="price">180 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Warm wooden tone, perfect for practice, singing and live performance.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Acoustic Guitar" data-price="180" data-img="assets/in guitar/acousticguitar.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="guitar" data-name="classical guitar">
+ <img src="assets/in guitar/classicalguitar.png" alt="Classical Guitar">
+ <div class="product-info"><h3>Classical Guitar</h3><p class="price">150 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Soft nylon strings, suitable for beginners and classical music.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Classical Guitar" data-price="150" data-img="assets/in guitar/classicalguitar.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="guitar" data-name="electric guitar">
+ <img src="assets/in guitar/electricguitar.png" alt="Electric Guitar">
+ <div class="product-info"><h3>Electric Guitar</h3><p class="price">260 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Strong stage sound for rock, pop and modern performance.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Electric Guitar" data-price="260" data-img="assets/in guitar/electricguitar.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="oud" data-name="traditional oud">
+ <img src="assets/in oud/oud1.png" alt="Traditional Oud">
+ <div class="product-info"><h3>Traditional Oud</h3><p class="price">220 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Arabic musical identity with a deep traditional sound.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Traditional Oud" data-price="220" data-img="assets/in oud/oud1.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="oud" data-name="concert oud">
+ <img src="assets/in oud/oud2.png" alt="Concert Oud">
+ <div class="product-info"><h3>Concert Oud</h3><p class="price">300 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Premium oud designed for stronger projection and clearer tone.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Concert Oud" data-price="300" data-img="assets/in oud/oud2.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="oud" data-name="student oud">
+ <img src="assets/in oud/oud3.png" alt="Student Oud">
+ <div class="product-info"><h3>Student Oud</h3><p class="price">170 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Affordable oud for learners and school music projects.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Student Oud" data-price="170" data-img="assets/in oud/oud3.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="piano" data-name="digital piano">
+ <img src="assets/in piano/digitalpiano.png" alt="Digital Piano">
+ <div class="product-info"><h3>Digital Piano</h3><p class="price">420 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Portable piano with modern sounds and headphone support.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Digital Piano" data-price="420" data-img="assets/in piano/digitalpiano.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="studio" data-name="studio microphone">
+ <img src="assets/studio/mic.png" alt="Studio Microphone">
+ <div class="product-info"><h3>Studio Microphone</h3><p class="price">95 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Clear vocal recording microphone for home studio use.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Studio Microphone" data-price="95" data-img="assets/studio/mic.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="studio" data-name="audio interface">
+ <img src="assets/studio/audioInterface.png" alt="Audio Interface">
+ <div class="product-info"><h3>Audio Interface</h3><p class="price">135 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Connect instruments and microphones to a computer for recording.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Audio Interface" data-price="135" data-img="assets/studio/audioInterface.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article>
+<article class="product-card" data-category="studio" data-name="studio headphones">
+ <img src="assets/studio/headphones.png" alt="Studio Headphones">
+ <div class="product-info"><h3>Studio Headphones</h3><p class="price">70 JD</p>
+ <button class="details-btn" data-en="View details" data-ar="عرض التفاصيل">View details</button>
+ <div class="product-details"><p>Comfortable monitoring headphones for practice and editing.</p><ul><li>High quality visual asset</li><li>Suitable for MOSIQATI customers</li><li>Available in store</li></ul><button class="btn primary add-cart" data-name="Studio Headphones" data-price="70" data-img="assets/studio/headphones.png" data-en="Add to cart" data-ar="اضف الى السلة">Add to cart</button></div></div>
+</article></section></main>
+<!-- Footer: shows store social media links and extra website information -->
+<footer class="footer">
+  <div>
+    <img src="assets/officialLogo.png" alt="MOSIQATI small logo" class="footer-logo">
+    <p data-en="A modern music store for instruments, studio tools, gifts and exclusive offers." data-ar="متجر موسيقي حديث للالات الموسيقية و معدات الاستوديو و الهدايا و العروض الحصرية.">A modern music store for instruments, studio tools, gifts and exclusive offers.</p>
+  </div>
+  <div class="footer-links">
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>
+  </div>
+</footer>
+
+</body>
+</html>
